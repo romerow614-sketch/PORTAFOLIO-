@@ -1,0 +1,258 @@
+:root {
+    --primary-bg: #0b0f19;
+    --secondary-bg: #111827;
+    --text-color: #ffffff;
+    --muted-text: #9ca3af;
+    --primary-color: #6366f1;
+    --primary-gradient-color: linear-gradient(135deg, #6366f1, #22d3ee);
+}
+
+body {
+    padding-top: 70px;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+}
+
+/* NAVBAR */
+.glass-nav {
+    background: rgba(15, 15, 20, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.navbar .nav-link {
+    color: #ddd;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #0d6efd;
+    transform: translateY(-2px);
+}
+.navbar-brand {
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #0d6efd;
+}
+
+#hero {
+    position: relative;
+    color: var(--text-color);
+}
+
+.hero-content .saludo {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+.hero-content .nombre {
+    font-size: 3rem;
+    font-weight: 700;
+    background: var(--primary-gradient-color);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content .descripcion {
+    max-width: 500px;
+    margin: 20px 0;
+    color: var(--muted-text);
+}
+
+.hero-img {
+    width: 280px;
+    height: 280px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 6px;
+    background: var(--secondary-gradient-color);
+}
+
+.hero-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+/* sobre mi */
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.section-title p {
+    color: var(--muted-text);
+}
+
+.about-img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    margin: 8px 8px 0 0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: var(--secondary-bg);
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: var(--primary-gradient-color);
+    color: #fff;
+}
+/* habilidades */
+.bg-soft {
+    background: var(--secondary-bg);
+}
+
+.skill-box {
+    margin-bottom: 25px;
+}
+
+.skill-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.skill-title i {
+    font-size: 1.3rem;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.skill-title span {
+    flex: 1;
+}
+
+.skill-title .percent {
+    flex: 0;
+    font-size: 0.9rem;
+    color: var(--muted-text);
+}
+
+.progress {
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: var(--primary-gradient-color);
+    border-radius: 10px;
+}
+ /* proyectos */
+ .project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.4s;
+    text-align: center;
+    color: #fff;
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+.project-links a {
+    margin: 5px;
+}
+
+/* CONTACTO */
+#contact {
+    color: #ffffff;
+}
+.contact-info .info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.contact-info i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    margin-right: 15px;
+}
+
+.contact-form .form-control {
+    background: transparent;
+    border-radius: 10px;
+}
+
+.contact-form .form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+/* FOOTER */
+#footer {
+    padding: 25px 0;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+#footer p {
+    margin: 0;
+    color: var(--muted-text);
+}
+
+.social-links a {
+    margin-left: 15px;
+    font-size: 1.3rem;
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+/* BOTÓN VOLVER ARRIBA */
+#backToTopButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    background: var(--primary-gradient-color);
+    color: #fff;
+    font-size: 1.2rem;
+    display: none;
+    z-index: 999;
+}
+

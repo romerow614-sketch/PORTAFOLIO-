@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi portafolio</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+        
+        <!-- Nombre -->
+        <a class="navbar-brand fw-bold" href="#">
+        Wilfredo<span class="text-primary"> Romero</span>
+        </a>
+
+        <!-- Botón hamburguesa (móvil) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú -->
+        <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+    <!--inicio-->
+    <section id="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+
+                <div class="col-lg-7 order-2 order-lg-1 hero-content"
+                    data-aos="fade-right"
+                    data-aos-delay="200">
+
+                    <span class="saludo">Hola, soy</span>
+
+                    <h1 class="nombre"
+                        data-aos="fade-up"
+                        data-aos-delay="400">
+                        Wilfredo Romero
+                    </h1>
+
+                    <p class="descripcion"
+                    data-aos="fade-up"
+                    data-aos-delay="600">
+                        Desarrollador Web Frontend enfocado en crear sitios modernos,
+                        responsivos y con buenas animaciones.
+                    </p>
+
+                    <div class="botones"
+                        data-aos="fade-up"
+                        data-aos-delay="800">
+                        <a href="#contact" class="btn btn-primary me-3">Contáctame</a>
+                        <a href="#projects" class="btn btn-outline-light">Ver proyectos</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 order-1 order-lg-2 text-center"
+                    data-aos="fade-left"
+                    data-aos-delay="400">
+
+                    <div class="hero-img">
+                        <img src="img/romero.jpg" alt="Foto de perfil">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Sobre mi-->
+    <section id="about" class="section-padding">
+        <div class="container">
+
+            <div class="section-title text-center mb-5"
+                data-aos="fade-up">
+                <h2>Sobre mí</h2>
+                <p>Conoce un poco más sobre quién soy y qué hago</p>
+            </div>
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-5 text-center mb-4 mb-lg-0"
+                    data-aos="fade-right"
+                    data-aos-delay="200">
+                    <img src="img/progrmanado.jpg" class="about-img" alt="Sobre mí">
+                </div>
+
+                <div class="col-lg-7"
+                    data-aos="fade-left"
+                    data-aos-delay="400">
+
+                    <h3>Desarrollador Web & Diseñador Digital</h3>
+
+                    <p>
+                        Soy desarrollador web con enfoque en diseño moderno,
+                        interfaces limpias y experiencias de usuario agradables.
+                        Me gusta crear sitios web rápidos, responsivos y bien estructurados.
+                    </p>
+
+                    <p>
+                        Trabajo con tecnologías actuales como HTML, CSS, JavaScript y Bootstrap,
+                        aplicando buenas prácticas y animaciones suaves.
+                    </p>
+
+                    <div class="skills mt-4">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                        <span>Diseño UI</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--habilidades-->
+    <section id="skills" class="section-padding bg-soft">
+        <div class="container">
+
+            <div class="section-title text-center mb-5"
+                data-aos="fade-up">
+                <h2>Habilidades</h2>
+                <p>Tecnologías con las que trabajo</p>
+            </div>
+
+            <div class="row">
+
+                <div class="col-lg-6"
+                    data-aos="fade-right"
+                    data-aos-delay="200">
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="bi bi-filetype-html"></i>
+                            <span>HTML</span>
+                            <span class="percent">90%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="bi bi-filetype-css"></i>
+                            <span>CSS</span>
+                            <span class="percent">85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="bi bi-bootstrap"></i>
+                            <span>Bootstrap</span>
+                            <span class="percent">80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:80%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6"
+                    data-aos="fade-left"
+                    data-aos-delay="200">
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="bi bi-filetype-js"></i>
+                            <span>JavaScript</span>
+                            <span class="percent">75%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-box">
+                        <div class="skill-title">
+                            <i class="bi bi-palette"></i>
+                            <span>Diseño UI</span>
+                            <span class="percent">70%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" style="width:70%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--proyectos-->
+    <section id="projects" class="section-padding">
+        <div class="container">
+
+            <div class="section-title text-center mb-5"
+                data-aos="fade-up">
+                <h2>Proyectos</h2>
+                <p>Algunos trabajos que he realizado</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- PROYECTO 1 -->
+                <div class="col-md-6 col-lg-4"
+                    data-aos="zoom-in"
+                    data-aos-delay="100">
+
+                    <div class="project-card">
+                        <img src="img/rin.jpg" alt="Proyecto 1">
+
+                        <div class="project-overlay">
+                            <h5>Portafolio Personal</h5>
+                            <p>HTML · CSS · Bootstrap</p>
+
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-light">
+                                    <i class="bi bi-eye"></i> Ver
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-light">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PROYECTO 2 -->
+                <div class="col-md-6 col-lg-4"
+                    data-aos="zoom-in"
+                    data-aos-delay="200">
+
+                    <div class="project-card">
+                        <img src="img/project2.jpg" alt="Proyecto 2">
+
+                        <div class="project-overlay">
+                            <h5>Landing Page</h5>
+                            <p>HTML · CSS · JS</p>
+
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-light">
+                                    <i class="bi bi-eye"></i> Ver
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-light">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- PROYECTO 3 -->
+                <div class="col-md-6 col-lg-4"
+                    data-aos="zoom-in"
+                    data-aos-delay="300">
+
+                    <div class="project-card">
+                        <img src="img/project3.jpg" alt="Proyecto 3">
+
+                        <div class="project-overlay">
+                            <h5>Sitio Responsive</h5>
+                            <p>Bootstrap · AOS</p>
+
+                            <div class="project-links">
+                                <a href="#" class="btn btn-sm btn-light">
+                                    <i class="bi bi-eye"></i> Ver
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-light">
+                                    <i class="bi bi-github"></i> Código
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--contacto-->
+    <section id="contact" class="section-padding bg-soft">
+        <div class="container">
+
+            <div class="section-title text-center mb-5"
+                data-aos="fade-up">
+                <h2>Contacto</h2>
+                <p>Hablemos sobre tu proyecto</p>
+            </div>
+
+            <div class="row">
+
+                <div class="col-lg-5 mb-4"
+                    data-aos="fade-right"
+                    data-aos-delay="200">
+
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="bi bi-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>romerow614@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-geo-alt"></i>
+                            <div>
+                                <h5>Ubicación</h5>
+                                <p>Bolivia-Cochabamba-Ivirgarzama</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <i class="bi bi-phone"></i>
+                            <div>
+                                <h5>Teléfono</h5>
+                                <p>+591 74805869</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FORMULARIO -->
+                <div class="col-lg-7"
+                    data-aos="fade-left"
+                    data-aos-delay="400">
+
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Nombre" required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Email" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Asunto">
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Mensaje"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+     <footer id="footer">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- TEXTO -->
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p>© 2025 Wilfredo Romero. Todos los derechos reservados.</p>
+                </div>
+
+                <!-- REDES -->
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-github"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTopButton" onclick="scrollToTop()">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <script>
+        AOS.init({
+            duration: 900,
+            once: true
+        });
+</script>
+</body>
+</html>
